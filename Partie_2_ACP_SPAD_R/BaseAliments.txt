@@ -1,0 +1,69 @@
+Alimentation pour 100 g	Groupe alimentaire	KCal	Protéine	Lipide	Glucide
+ Manioc	féculent	140	1,5	0,5	35
+Arachide 	Fruits et légumes	585	26	49,8	18,8
+Avocat	Fruits et légumes	167	2,1	16,4	4,7
+Banane plantain	féculent	100	1	0	24
+Beurre	Graisses Sucres et divers	716	0,6	81	0,4
+Biscottes	féculent	389	9,9	4,3	75
+Bouillon Cube	Graisses Sucres et divers	120	20	3	5
+Brioche	féculent	302	7,4	7,6	54
+Cacao poudre non sucré	Graisses Sucres et divers	315	18,5	21,7	11,5
+Cacao poudre sucré	Graisses Sucres et divers	456	16,8	23,7	44
+Camembert	laitage	303	17	25	2
+Carottes crues	Fruits et légumes	42	1,1	0,2	8,7
+Champignons 	Fruits et légumes	35	1,9	0,6	5,4
+Chocolat  lait	Graisses Sucres et divers	520	4,4	35,1	57,4
+Citron	Fruits et légumes	25	0,5	0,2	8
+Cœur agneau	Viandes œufs poissons	260	29,4	14,4	1
+Concombres	Fruits et légumes	15	0,9	0,1	2,8
+Confiture	Graisses Sucres et divers	272	0,6	10,6	73,1
+Côtelette porc	Viandes œufs poissons	332	28,5	24,2	0
+Crevettes 	Viandes œufs poissons	91	18,1	0,8	1,5
+Croissant	féculent	577	5,8	40	47
+Epinards	Fruits et légumes	23	3	0,3	3
+Foie	Viandes œufs poissons	140	19,9	3,8	5,3
+Foie	Viandes œufs poissons	518	7	50	10
+Haricots 	Fruits et légumes	118	7,8	0,6	19,7
+Huile	Graisses Sucres et divers	900	0	100	0
+Igname	féculent	118	1,5	0,2	28
+Jambon cru	Viandes œufs poissons	330	15	30	0
+Lait concentré sucré	laitage	350	10	10,4	54
+Lait écrémé	laitage	36	3,6	0,1	5
+Lait entier	laitage	65	3,5	3,5	4,9
+Laitue	Fruits et légumes	14	1,2	0,2	2
+Langue bœuf	Viandes œufs poissons	207	16,4	15	0,4
+Levure	Graisses Sucres et divers	163	5,2	0	37,8
+Mais cru	Fruits et légumes	127	4,1	2,4	23,7
+Miel	Graisses Sucres et divers	304	0,3	0	82,3
+Noix de coco	Fruits et légumes	604	5,6	62	6,4
+Œuf entier	Viandes œufs poissons	163	12,9	11,6	0,9
+Oignon blanc 	Fruits et légumes	38	1,5	0,1	8,1
+Olive verte	Fruits et légumes	1116	1,4	12,7	0
+Orange	Fruits et légumes	49	1	0,2	11,7
+Pain	féculent	255	7	0,8	55
+Pamplemousse	Fruits et légumes	43	0,6	0,1	9
+Pastèque	Fruits et légumes	21	0,4	0	5
+Pâté	Viandes œufs poissons	460	14	42	5
+Pâtes 	féculent	111	3,4	0,4	22,9
+Persil	Fruits et légumes	55	3,7	1	8
+Petits pois 	Fruits et légumes	41	5,4	0,4	4,3
+Poisson cuit	Viandes œufs poissons	176	16,6	8,9	6,5
+Pomme	Fruits et légumes	58	0,2	0,6	13,5
+Pomme de terre frites	Fruits et légumes	568	5,3	39,8	48,4
+Raisin frais	Fruits et légumes	63	0,6	0	16,1
+Raisin sec	Fruits et légumes	289	2,5	0,2	76,5
+Riz cuit	féculent	109	1,5	0,6	24,1
+Rognons 	Viandes œufs poissons	86	15,7	2,6	0
+Rôti de porc	Viandes œufs poissons	373	22,6	30,6	0
+Sardine à huile	Viandes œufs poissons	188	20	12	0
+Saucisson	Viandes œufs poissons	294	14	26	1
+Soja	féculent	412	15	9	66
+Sucre normal	Graisses Sucres et divers	385	0	0	99,5
+Tapioca	féculent	338	19,1	2	82
+Thon frais	Viandes œufs poissons	225	27	13	0
+Tomate crue	Fruits et légumes	22	1,1	0,2	4,2
+Tripes	Viandes œufs poissons	100	19,1	2	0
+Vache qui rit	laitage	280	18	22	2,5
+Viande bœuf	Viandes œufs poissons	176	20,2	10,6	0
+Yaourt aux fruits	laitage	98	4	1,5	17
+Yaourt nature	laitage	45	5	1,5	4,5

@@ -1,0 +1,16 @@
+LOG = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFOTU02.LOG"
+OUT = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFOTU02.LST"
+NDIC = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFOTU01.DIC"
+NDON = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFOTU01.DON"
+NGUS = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFOTU01.GUS"
+NGRI = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFOTU02.GRI"
+FBGRI = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFOTU02.FGH"
+NCOEF = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFOTU02.TBL"
+PROC RECIP
+Classification hiérarchique directe
+:----- PARAMETRES
+NAXU = TOT, NTERM = 50, NIVED = 50, LTERM = NON, NAXED = 5, LDESC = OUI, >
+LDEND = LARGE, LEXCE = OUI
+:===========================================================================
+PROC ECGRI
+Ecriture du fichier graphique hiérarchique

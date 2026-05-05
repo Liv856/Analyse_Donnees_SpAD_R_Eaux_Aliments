@@ -1,0 +1,20 @@
+[FILIERE]
+titre_filiere=FilièreAlimentAcp
+nom_generique=XJFOTU
+version=5.5
+base=C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\BaseAcpAliment.sba
+nombre_etapes= 2
+options=0
+date_base=22/05/2025 20:47:15
+[ETAPE 1]
+nom_etape=COPRI
+etape_executable=OUI
+etape_parametrable=OUI
+etape_resultats_valides=OUI
+etape_active=OUI
+[ETAPE 2]
+nom_etape=CLASSIF
+etape_executable=OUI
+etape_parametrable=OUI
+etape_resultats_valides=OUI
+etape_active=OUI

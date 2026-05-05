@@ -1,0 +1,30 @@
+LOG = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFNWN01.LOG"
+OUT = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFNWN01.LST"
+NDICA = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\BaseAcpAliment.LAR"
+NDONA = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\BaseAcpAliment.DAR"
+NDIC = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFNWN01.DIC"
+NDON = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFNWN01.DON"
+NGUS = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFNWN01.GUS"
+FBGUS = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFNWN01.FGF"
+FBDON = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\BaseAcpAliment.sba"
+PROC LBASE
+Lecture de la base SPAD
+NAPEL = 0
+PROC SELEC
+Sélection des individus et des variables pour l'analyse
+:----- PARAMETRES
+LEDIT = COURT, LESTI = NON, LZERO = REC, LSELI = TOT, IMASS = UNIF, >
+TIRER = NON
+: ---- VARIABLE(S) RETENUE(S)
+CONT ACT  3--6
+FIN
+:===========================================================================
+NCOEF = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFNWN01.TBL"
+PROC COPRI
+Analyse des correspondances principales
+:-----PARAMETRES
+LGUS = OUI, LCORR = OUI, NVEDI = TOT, NAXE = 4, NAXED = 5, LPERM = NON, >
+NAVIR = 2, LEDIN = NON, LEXCE = OUI, LEXIND = 1, LEXCOR = 2
+:===========================================================================
+PROC ECGUS
+Ecriture du fichier graphique factoriel

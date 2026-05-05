@@ -1,0 +1,232 @@
+X OUT = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFNWN01.LST"
+X NDICA = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\BaseAcpAliment.LAR"
+X NDONA = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\BaseAcpAliment.DAR"
+X NDIC = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFNWN01.DIC"
+X NDON = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFNWN01.DON"
+X NGUS = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFNWN01.GUS"
+X FBGUS = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFNWN01.FGF"
+X FBDON = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\BaseAcpAliment.sba"
+p 
+a1PROCEDURE ** LBASE **
+X Lecture de la base SPAD                                                         
+b2EXECUTION DE LA PROCEDURE
+  LE  22 MAI       2025 A  20 HEURES  48 MINUTES  54 SECONDES
+Z 
+p 
+b2LECTURE DU FICHIER BASE
+  NOM DE LA BASE      : C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\BaseAcpAliment.sba
+  NOMBRE D'INDIVIDUS             :       68
+  NOMBRE DE VARIABLES NUMERIQUES :        6
+  NOMBRE DE VARIABLES TEXTUELLES :        0
+Z 
+p 
+b2PARAMETRES ENREGISTRES SUR NDICA
+  ENREGISTREMENT 1 ... TITRE : Importation de données ASCII                                                    
+  ENREGISTREMENT 2 ... NQEXA =    6  : NOMBRE DE VARIABLES NUMERIQUES ENREGISTREES
+                       NXMOD =   67  : NOMBRE MAXIMUM DE MODALITES
+                       NQTEX =    0  : NOMBRE DE VARIABLES TEXTUELLES ENREGISTREES
+Z 
+p 
+b2PARAMETRES ENREGISTRES SUR NDONA
+  ENREGISTREMENT 1 ... TITRE : Importation de données ASCII                                                    
+  ENREGISTREMENT 2 ... NQEXA =      6     : NOMBRE DE VARIABLES NUMERIQUES ENREGISTREES
+                       NIDI  =      1     : LONGUEUR DE L'IDENTIFICATEUR DES INDIVIDUS
+                       NIEXA =     68     : NOMBRE D'INDIVIDUS ENREGISTRES
+                       TEST  = 999999.00  : VALEUR REPERANT LES DONNEES CONTINUES MANQUANTES
+                       NQTEX =      0     : NOMBRE DE VARIABLES TEXTUELLES ENREGISTREES
+Z 
+ 2FIN DE LA PROCEDURE ** LBASE **
+Z 
+X NAPEL = 0
+p 
+a1PROCEDURE ** SELEC **
+X Sélection des individus et des variables pour l'analyse                         
+b2EXECUTION DE LA PROCEDURE
+  LE  22 MAI       2025 A  20 HEURES  48 MINUTES  54 SECONDES
+Z 
+p 
+b2PARAMETRES LUS SUR NDICA
+  ENREGISTREMENT 1 ... TITRE : Importation de données ASCII                                                    
+  ENREGISTREMENT 2 ... NQEXA =    6  : NOMBRE DE VARIABLES NUMERIQUES ENREGISTREES
+                       NXMOD =   67  : NOMBRE MAXIMUM DE MODALITES
+                       NQTEX =    0  : NOMBRE DE VARIABLES TEXTUELLES ENREGISTREES
+Z 
+p 
+b2PARAMETRES LUS SUR NDONA
+  ENREGISTREMENT 1 ... TITRE : Importation de données ASCII                                                    
+  ENREGISTREMENT 2 ... NQEXA =      6     : NOMBRE DE VARIABLES NUMERIQUES ENREGISTREES
+                       NIDI  =      1     : LONGUEUR DE L'IDENTIFICATEUR DES INDIVIDUS
+                       NIEXA =     68     : NOMBRE D'INDIVIDUS ENREGISTRES
+                       TEST  = 999999.00  : VALEUR REPERANT LES DONNEES CONTINUES MANQUANTES
+                       NQTEX =      0     : NOMBRE DE VARIABLES TEXTUELLES ENREGISTREES
+Z 
+p 
+b2PARAMETRES DE LA PROCEDURE
+     LSELI  =     TOT       mode de selection des individus (0=TOT, 1=LIST, 2=FILT).                       
+     IMASS  =    UNIF       numero de la variable 'poids des individus' (0=UNIF, -1=FORCE).                
+     LZERO  =     REC       recodage des reponses manquantes (0=NOREC, 1=REC).                             
+     LEDIT  =   COURT       impression du dictionnaire des variables retenues (0=NON,1=COURT, 2=LONG).     
+   * NXFIL  =      20       nombre maximum de constantes employees dans le filtre (si LSELI=FILT ou 2)     
+     TIRER  =     NON       tirage d'un sous echantillon aleatoire.                                        
+     LESTI  =     NON       estimation des donn‚es manquantes des frequences actives (1=OUI,0=NON)         
+Z 
+p 
+b2EDITION DES LISTES DES VARIABLES SELECTIONNEES.
+  : ---- VARIABLE(S) RETENUE(S)                                                   
+     1     CONT ACT  3--6                                                                  
+     2     FIN                                                                             
+p
+b2BILAN DE LA SELECTION DES VARIABLES
+ e----------+--------+-------------------------------------------------------
+ e  STATUT  | NOMBRE |                          NUMEROS
+ e----------+--------+-------------------------------------------------------
+            |        |
+   CONT ACT |    4   |    3    4    5    6
+ f----------+--------+-------------------------------------------------------
+p 
+b2PARAMETRES ENREGISTRES SUR NDON 
+  ENREGISTREMENT 1 ... TITRE : Sélection des individus et des variables pour l'analyse                         
+  ENREGISTREMENT 2 ... NVTOT =      5     : NOMBRE DE VARIABLES ENREGISTREES
+                       NIDI  =      1     : LONGUEUR DE L'IDENTIFICATEUR DES INDIVIDUS
+                       NITOT =     68     : NOMBRE D'INDIVIDUS ENREGISTRES
+                       TEST  = 999999.00  : VALEUR REPERANT LES DONNEES CONTINUES MANQUANTES
+Z 
+p 
+b2PARAMETRES ENREGISTRES SUR NDIC 
+  ENREGISTREMENT 1 ... TITRE : Sélection des individus et des variables pour l'analyse                         
+  ENREGISTREMENT 2 ... NVTOT    =    5                          : NOMBRE DE VARIABLES ENREGISTREES
+                       NXMOC    =    1      NXMAC    =    0     : NOMBRE MAXIMUM DE MODALITES (GLOBAL, QUESTIONS ACTIVES)
+                       NMTOT    =    0      NMACT    =    0     : NOMBRE TOTAL DE MODALITES   (GLOBAL, QUESTIONS ACTIVES)
+                       NITOT    =   68      NIACT    =   68     : NOMBRE D'INDIVIDUS  (TOTAL, ACTIFS)
+                       PITOT    =   68.00   PIACT    =   68.00  : POIDS DES INDIVIDUS (TOTAL, ACTIFS)
+                       LANAL    =    1                          : RECODAGE DES REPONSES MANQUANTES
+                       NVSTA(1) =    0      NVSTA(2) =    0     : NOMBRE DE QUESTIONS  (ACTIVES, ILLUSTRATIVES)
+                       NVSTA(3) =    4      NVSTA(4) =    0     : NOMBRE DE CONTINUES  (ACTIVES, ILLUSTRATIVES)
+                       NVSTA(5) =    0      NVSTA(6) =    0     : NOMBRE DE FREQUENCES (ACTIVES, ILLUSTRATIVES)
+                       NVSTA(7) =    0      NVSTA(8) =    0     : NOMBRE DE DISTANCES  (ACTIVES, ILLUSTRATIVES)
+Z
+p 
+b2PARAMETRES LUS SUR NDIC 
+  ENREGISTREMENT 1 ... TITRE : Sélection des individus et des variables pour l'analyse                         
+  ENREGISTREMENT 2 ... NVTOT    =    5                          : NOMBRE DE VARIABLES ENREGISTREES
+                       NXMOC    =    1      NXMAC    =    0     : NOMBRE MAXIMUM DE MODALITES (GLOBAL, QUESTIONS ACTIVES)
+                       NMTOT    =    0      NMACT    =    0     : NOMBRE TOTAL DE MODALITES   (GLOBAL, QUESTIONS ACTIVES)
+                       NITOT    =   68      NIACT    =   68     : NOMBRE D'INDIVIDUS  (TOTAL, ACTIFS)
+                       PITOT    =   68.00   PIACT    =   68.00  : POIDS DES INDIVIDUS (TOTAL, ACTIFS)
+                       LANAL    =    1                          : RECODAGE DES REPONSES MANQUANTES
+                       NVSTA(1) =    0      NVSTA(2) =    0     : NOMBRE DE QUESTIONS  (ACTIVES, ILLUSTRATIVES)
+                       NVSTA(3) =    4      NVSTA(4) =    0     : NOMBRE DE CONTINUES  (ACTIVES, ILLUSTRATIVES)
+                       NVSTA(5) =    0      NVSTA(6) =    0     : NOMBRE DE FREQUENCES (ACTIVES, ILLUSTRATIVES)
+                       NVSTA(7) =    0      NVSTA(8) =    0     : NOMBRE DE DISTANCES  (ACTIVES, ILLUSTRATIVES)
+Z
+ 2FIN DE LA PROCEDURE ** SELEC **
+Z 
+X NCOEF = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFNWN01.TBL"
+p 
+a1PROCEDURE ** COPRI **
+X Analyse des correspondances principales                                         
+b2EXECUTION DE LA PROCEDURE
+  LE  22 MAI       2025 A  20 HEURES  48 MINUTES  54 SECONDES
+Z 
+p 
+b2PARAMETRES LUS SUR NDIC 
+  ENREGISTREMENT 1 ... TITRE : Sélection des individus et des variables pour l'analyse                         
+  ENREGISTREMENT 2 ... NVTOT    =    5                          : NOMBRE DE VARIABLES ENREGISTREES
+                       NXMOC    =    1      NXMAC    =    0     : NOMBRE MAXIMUM DE MODALITES (GLOBAL, QUESTIONS ACTIVES)
+                       NMTOT    =    0      NMACT    =    0     : NOMBRE TOTAL DE MODALITES   (GLOBAL, QUESTIONS ACTIVES)
+                       NITOT    =   68      NIACT    =   68     : NOMBRE D'INDIVIDUS  (TOTAL, ACTIFS)
+                       PITOT    =   68.00   PIACT    =   68.00  : POIDS DES INDIVIDUS (TOTAL, ACTIFS)
+                       LANAL    =    1                          : RECODAGE DES REPONSES MANQUANTES
+                       NVSTA(1) =    0      NVSTA(2) =    0     : NOMBRE DE QUESTIONS  (ACTIVES, ILLUSTRATIVES)
+                       NVSTA(3) =    4      NVSTA(4) =    0     : NOMBRE DE CONTINUES  (ACTIVES, ILLUSTRATIVES)
+                       NVSTA(5) =    0      NVSTA(6) =    0     : NOMBRE DE FREQUENCES (ACTIVES, ILLUSTRATIVES)
+                       NVSTA(7) =    0      NVSTA(8) =    0     : NOMBRE DE DISTANCES  (ACTIVES, ILLUSTRATIVES)
+Z
+p 
+b2PARAMETRES LUS SUR NDON 
+  ENREGISTREMENT 1 ... TITRE : Sélection des individus et des variables pour l'analyse                         
+  ENREGISTREMENT 2 ... NVTOT =      5     : NOMBRE DE VARIABLES ENREGISTREES
+                       NIDI  =      1     : LONGUEUR DE L'IDENTIFICATEUR DES INDIVIDUS
+                       NITOT =     68     : NOMBRE D'INDIVIDUS ENREGISTRES
+                       TEST  = 999999.00  : VALEUR REPERANT LES DONNEES CONTINUES MANQUANTES
+Z 
+p 
+b2PARAMETRES DE LA PROCEDURE
+     LCORR  =     OUI       analyse de la matrice des correlations (0=NON, 1=OUI).                         
+     NAXE   =       4       nombre d'axes retenus.                                                         
+  0  NVEDI  =     TOT       nombre de valeurs propres dont on edite l'histogramme.                         
+     LPERM  =     NON       edition de la matrice rangee dans l'ordre du premier facteur (0=NON, 1=OUI).   
+     LEDIN  =     NON       impression des coordonnees des individus (0=NON, 1=ACT, 2=TOT).                
+X 
+  ATTENTION (VALPA-801)
+  LE PARAMETRE NAXED  EGAL A      5 DEPASSE SA BORNE SUPERIEURE
+  FIXEE A      4
+  ON LUI ATTRIBUE SA VALEUR PAR DEFAUT.
+X 
+  0* NAXED  =       4       nombre d'axes pour lesquels sont editees les coordonnees.                      
+     NAVIR  =       2       nombre de chiffres apres la virgule (edition des coordonnees).                 
+     LGUS   =     OUI       ecriture sur NGUS de la matrice de correlation                                 
+     LEXCE  =     OUI       creation d'un fichier pour EXCEL (0=NON, 1=OUI).                               
+     LEXCOR =       2       libelles pour l'edition de la matrice des correlations (1=COURT, 2=LONG).      
+     LEXIND =       1       ecriture sur le fichier NCOEF des resultats pour les individus                 
+Z 
+p 
+b2PARAMETRES ENREGISTRES SUR NGUS 
+  ENREGISTREMENT 1 ... TITRE : Analyse des correspondances principales                                         
+  ENREGISTREMENT 2 ... NAXE      =    4                           : NOMBRE D'AXES ENREGISTRES
+                       LORIG     =    1                           : ORIGINE (A.C.P. : CORRELATIONS    )
+                       NIDI      =    1      NIDV      =    6     : LONGUEUR IDENTIFICATEURS (INDIVIDUS, VARIABLES)
+                       NLTYP(1)  =   68      NLTYP(2)  =    0     : NOMBRE D'INDIVIDUS   (ACTIFS,  ILLUSTRATIFS)
+                       NLTYP(3)  =    0      NLTYP(4)  =    0     : NOMBRE DE MODALITES  (ACTIVES, ILLUSTRATIVES)
+                       NLTYP(5)  =    4      NLTYP(6)  =    0     : NOMBRE DE CONTINUES  (ACTIVES, ILLUSTRATIVES)
+                       NLTYP(7)  =    0      NLTYP(8)  =    0     : NOMBRE DE FREQUENCES (ACTIVES, ILLUSTRATIVES)
+                       NLTYP(9)  =    0      NLTYP(10) =    0     : NOMBRE DE DISTANCES  (ACTIVES, ILLUSTRATIVES)
+                       NLTYP(11) =    4                           : ANCIENS AXES UNITAIRES (ACP)
+Z 
+ 2FIN DE LA PROCEDURE ** COPRI **
+Z 
+p 
+a1PROCEDURE ** ECGUS **
+X Ecriture du fichier graphique factoriel                                         
+b2EXECUTION DE LA PROCEDURE
+  LE  22 MAI       2025 A  20 HEURES  48 MINUTES  54 SECONDES
+Z 
+p 
+b2PARAMETRES LUS SUR NDIC 
+  ENREGISTREMENT 1 ... TITRE : Sélection des individus et des variables pour l'analyse                         
+  ENREGISTREMENT 2 ... NVTOT    =    5                          : NOMBRE DE VARIABLES ENREGISTREES
+                       NXMOC    =    1      NXMAC    =    0     : NOMBRE MAXIMUM DE MODALITES (GLOBAL, QUESTIONS ACTIVES)
+                       NMTOT    =    0      NMACT    =    0     : NOMBRE TOTAL DE MODALITES   (GLOBAL, QUESTIONS ACTIVES)
+                       NITOT    =   68      NIACT    =   68     : NOMBRE D'INDIVIDUS  (TOTAL, ACTIFS)
+                       PITOT    =   68.00   PIACT    =   68.00  : POIDS DES INDIVIDUS (TOTAL, ACTIFS)
+                       LANAL    =    1                          : RECODAGE DES REPONSES MANQUANTES
+                       NVSTA(1) =    0      NVSTA(2) =    0     : NOMBRE DE QUESTIONS  (ACTIVES, ILLUSTRATIVES)
+                       NVSTA(3) =    4      NVSTA(4) =    0     : NOMBRE DE CONTINUES  (ACTIVES, ILLUSTRATIVES)
+                       NVSTA(5) =    0      NVSTA(6) =    0     : NOMBRE DE FREQUENCES (ACTIVES, ILLUSTRATIVES)
+                       NVSTA(7) =    0      NVSTA(8) =    0     : NOMBRE DE DISTANCES  (ACTIVES, ILLUSTRATIVES)
+Z
+p 
+b2PARAMETRES LUS SUR NDON 
+  ENREGISTREMENT 1 ... TITRE : Sélection des individus et des variables pour l'analyse                         
+  ENREGISTREMENT 2 ... NVTOT =      5     : NOMBRE DE VARIABLES ENREGISTREES
+                       NIDI  =      1     : LONGUEUR DE L'IDENTIFICATEUR DES INDIVIDUS
+                       NITOT =     68     : NOMBRE D'INDIVIDUS ENREGISTRES
+                       TEST  = 999999.00  : VALEUR REPERANT LES DONNEES CONTINUES MANQUANTES
+Z 
+p 
+b2PARAMETRES LUS SUR NGUS 
+  ENREGISTREMENT 1 ... TITRE : Analyse des correspondances principales                                         
+  ENREGISTREMENT 2 ... NAXE      =    4                           : NOMBRE D'AXES ENREGISTRES
+                       LORIG     =    1                           : ORIGINE (A.C.P. : CORRELATIONS    )
+                       NIDI      =    1      NIDV      =    6     : LONGUEUR IDENTIFICATEURS (INDIVIDUS, VARIABLES)
+                       NLTYP(1)  =   68      NLTYP(2)  =    0     : NOMBRE D'INDIVIDUS   (ACTIFS,  ILLUSTRATIFS)
+                       NLTYP(3)  =    0      NLTYP(4)  =    0     : NOMBRE DE MODALITES  (ACTIVES, ILLUSTRATIVES)
+                       NLTYP(5)  =    4      NLTYP(6)  =    0     : NOMBRE DE CONTINUES  (ACTIVES, ILLUSTRATIVES)
+                       NLTYP(7)  =    0      NLTYP(8)  =    0     : NOMBRE DE FREQUENCES (ACTIVES, ILLUSTRATIVES)
+                       NLTYP(9)  =    0      NLTYP(10) =    0     : NOMBRE DE DISTANCES  (ACTIVES, ILLUSTRATIVES)
+                       NLTYP(11) =    4                           : ANCIENS AXES UNITAIRES (ACP)
+Z 
+ 2FIN DE LA PROCEDURE ** ECGUS **
+Z 
+a1FIN NORMALE DE L'ANALYSE
+Z 

@@ -1,0 +1,3 @@
+﻿* Encoding: UTF-8.
+MEANS TABLES=CalciumCA MagnésiumMG ChlorureCL BY Type 
+/CELLS=MEAN STDDEV VARIANCE MAX MIN RANGE.

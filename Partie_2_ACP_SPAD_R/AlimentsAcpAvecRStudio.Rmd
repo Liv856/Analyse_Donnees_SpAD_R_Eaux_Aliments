@@ -1,0 +1,246 @@
+
+```{r}
+#Installer les packages pour l'ACP
+install.packages("readxl")
+install.packages("FactoMineR")
+install.packages("factoextra")
+```
+
+
+
+```{r}
+#Charger les bibliothèques
+library(readxl)
+library(FactoMineR)
+library(factoextra)
+
+```
+
+
+
+```{r}
+#Lire le fichier excel
+library(readxl)
+data <- read_excel("C:/Users/iRon fist/Desktop/BaseAliments.xlsx")
+
+```
+
+
+```{r}
+#Lire l'entete de sa base c'est à dire les premières lignes 
+head(data)
+```
+
+
+
+
+```{r}
+#Déinir les variables contnues(quantitatives)
+data_acp <- df[, c("KCal", "Protéine", "Lipide", "Glucide")]
+```
+
+
+
+```{r}
+#Lancer l'ACP
+res.pca <- PCA(data_acp, scale.unit = TRUE, graph = FALSE)
+
+```
+
+
+
+```{r}
+# Faire la statistique descriptiive
+# Moyenne
+moyenne <- apply(data_quant, 2, mean)
+
+# Écart-type
+ecart_type <- apply(data_quant, 2, sd)
+
+# Étendue (max - min)
+etendue <- apply(data_quant, 2, function(x) max(x) - min(x))
+
+# Minimum
+minimum <- apply(data_quant, 2, min)
+
+# Maximum
+maximum <- apply(data_quant, 2, max)
+
+# Variance
+variance <- apply(data_quant, 2, var)
+stats <- data.frame(
+  Moyenne = moyenne,
+  Ecart_Type = ecart_type,
+  Etendue = etendue,
+  Minimum = minimum,
+  Maximum = maximum,
+  Variance = variance
+)
+
+print(stats)
+```
+
+
+
+
+```{r}
+#Histogramme des valeurs propres 
+fviz_eig(acp, addlabels = TRUE, ylim = c(0, 100))
+
+#les valeurs meme
+eig.val <- acp$eig
+eig.val
+
+```
+
+
+
+```{r}
+acp$var$coord # Coordonnées des variables
+acp$var$contrib      # Contributions des variables aux axes
+acp$var$cos2         # Qualité de représentation des variables
+
+```
+
+
+
+```{r}
+acp$ind$coord        # Coordonnées des individus sur les axes
+
+
+acp$ind$contrib      # Contributions des individus à chaque axe
+
+
+acp$ind$cos2    # Qualité de représentation des individus (cos²)
+
+```
+
+
+
+```{r}
+#DISTO
+# Récupérer les coordonnées
+coords <- acp$ind$coord
+
+# Calculer la distance euclidienne à l'origine (0,0,...)
+dist_origin <- apply(coords, 1, function(x) sqrt(sum(x^2)))
+
+# Afficher les distances
+dist_origin
+
+```
+
+
+
+
+```{r}
+#Graphique des variables 
+fviz_pca_var(res.pca, col.var = "cos2", repel = TRUE)
+```
+
+
+
+
+```{r}
+#plan factoriel des individus 
+
+fviz_pca_ind(res.pca, col.ind = "cos2", repel = TRUE)
+
+```
+
+
+
+
+
+```{r}
+d <- dist(coord, method = "euclidean")  # Matrice des distances avant le cah
+
+```
+
+
+```{r}
+cah <- hclust(d, method = "ward.D2")  # Méthode Ward.D2 = la plus courante
+
+```
+
+
+
+```{r}
+plot(cah, hang = -1, main = "Dendrogramme de la CAH", xlab = "", sub = "")
+library(dendextend)
+dend <- as.dendrogram(cah)
+dend <- color_branches(dend, k = 3)
+plot(dend, main = "Dendrogramme CAH coloré")
+```
+
+
+
+```{r}
+# Pour nous permettre de classer les groupes
+install.packages("factoextra")
+library(factoextra)
+
+```
+
+
+
+
+```{r}
+# À partir de ton objet de CAH (ex: cah)
+grp <- cutree(cah, k = 3)  # k = nombre de groupes choisis
+
+# Pour visualiser l'appartenance de chaque individu :
+table(grp)
+
+# Pour ajouter les groupes sur l’ACP :
+library(factoextra)
+fviz_cluster(list(data = data_acp, cluster = grp),
+             palette = "jco",
+             ellipse.type = "convex",
+             repel = TRUE,
+             ggtheme = theme_minimal())
+
+```
+
+
+
+
+
+
+```{r}
+# chaque individu dans son groupe sous forme de tableau
+tableau_classification <- data.frame(
+  Individu = 1:length(grp),
+  Groupe = grp
+)
+
+# Pour l'afficher
+print(tableau_classification)
+
+```
+
+
+
+
+
+
+```{r}
+#Tableau de caractérisation par les variables quantitatives (moyennes, écart-types, V.test)
+res_catdes$quanti
+
+```
+
+
+
+
+```{r}
+#Tableau de caractérisation par les modalités qualitatives
+res_catdes$category
+
+
+```
+
+
+
+
+

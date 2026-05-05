@@ -1,0 +1,99 @@
+X OUT = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFNWN02.LST"
+X NDIC = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFNWN01.DIC"
+X NDON = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFNWN01.DON"
+X NGUS = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFNWN01.GUS"
+X NGRI = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFNWN02.GRI"
+X FBGRI = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFNWN02.FGH"
+X NCOEF = "C:\Users\iRon fist\Desktop\Projet analyse données\PARTIE II Base Aliment ACP\XJFNWN02.TBL"
+p 
+a1PROCEDURE ** RECIP **
+X Classification hiérarchique directe                                             
+b2EXECUTION DE LA PROCEDURE
+  LE  22 MAI       2025 A  20 HEURES  58 MINUTES  23 SECONDES
+Z 
+p 
+b2PARAMETRES LUS SUR NGUS 
+  ENREGISTREMENT 1 ... TITRE : Analyse des correspondances principales                                         
+  ENREGISTREMENT 2 ... NAXE      =    4                           : NOMBRE D'AXES ENREGISTRES
+                       LORIG     =    1                           : ORIGINE (A.C.P. : CORRELATIONS    )
+                       NIDI      =    1      NIDV      =    6     : LONGUEUR IDENTIFICATEURS (INDIVIDUS, VARIABLES)
+                       NLTYP(1)  =   68      NLTYP(2)  =    0     : NOMBRE D'INDIVIDUS   (ACTIFS,  ILLUSTRATIFS)
+                       NLTYP(3)  =    0      NLTYP(4)  =    0     : NOMBRE DE MODALITES  (ACTIVES, ILLUSTRATIVES)
+                       NLTYP(5)  =    4      NLTYP(6)  =    0     : NOMBRE DE CONTINUES  (ACTIVES, ILLUSTRATIVES)
+                       NLTYP(7)  =    0      NLTYP(8)  =    0     : NOMBRE DE FREQUENCES (ACTIVES, ILLUSTRATIVES)
+                       NLTYP(9)  =    0      NLTYP(10) =    0     : NOMBRE DE DISTANCES  (ACTIVES, ILLUSTRATIVES)
+                       NLTYP(11) =    4                           : ANCIENS AXES UNITAIRES (ACP)
+Z 
+p 
+b2PARAMETRES DE LA PROCEDURE
+     NAXU   =     TOT       nombre d'axes retenus.                                                         
+     NTERM  =      50       nombre d'elements terminaux de l'arbre a sauvegarder.                          
+  0  NIVED  =      50       nombre de niveaux dont on edite l'histogramme des indices (0=NON).             
+     LTERM  =     NON       edition de la composition des elements terminaux (0=NON, 1=OUI).               
+X 
+  ATTENTION (VALPA-801)
+  LE PARAMETRE NAXED  EGAL A      5 DEPASSE SA BORNE SUPERIEURE
+  FIXEE A      4
+  ON LUI ATTRIBUE SA VALEUR PAR DEFAUT.
+X 
+   * NAXED  =       5       nombre de coordonnees pour l'edition des elements terminaux (0=NON).           
+     LDESC  =     OUI       description des noeuds de l'arbre (0=NON, 1=OUI).                              
+     LDEND  =   LARGE       edition du dendrogramme (0=NON, 1=DENSE, 2=LARGE).                             
+     LEXCE  =     OUI       creation d'un fichier pour EXCEL (0=NON, 1=OUI).                               
+Z 
+p 
+b2PARAMETRES ENREGISTRES SUR NGRI 
+  ENREGISTREMENT 1 ... TITRE : Classification hiérarchique directe                                             
+  ENREGISTREMENT 2 ... NINDI =   68     : NOMBRE D'INDIVIDUS AGREGES
+                       NCTET =    2     : NOMBRE DE TERMINAUX EN TETE
+                       NTERM =   50     : NOMBRE D'ELEMENTS TERMINAUX ENREGISTRES
+                       NVARU =    4     : NOMBRE DE VARIABLES UTILISEES
+                       PTOTI =   68.00  : POIDS TOTAL DES INDIVIDUS
+                       LORIG =    1     : ORIGINE (A.C.P. : CORRELATIONS       )
+                       LMETH =    1     : PROCEDURE (RECIP)
+Z 
+ 2FIN DE LA PROCEDURE ** RECIP **
+Z 
+p 
+a1PROCEDURE ** ECGRI **
+X Ecriture du fichier graphique hiérarchique                                      
+b2EXECUTION DE LA PROCEDURE
+  LE  22 MAI       2025 A  20 HEURES  58 MINUTES  23 SECONDES
+Z 
+p 
+b2PARAMETRES LUS SUR NDIC 
+  ENREGISTREMENT 1 ... TITRE : Sélection des individus et des variables pour l'analyse                         
+  ENREGISTREMENT 2 ... NVTOT    =    5                          : NOMBRE DE VARIABLES ENREGISTREES
+                       NXMOC    =    1      NXMAC    =    0     : NOMBRE MAXIMUM DE MODALITES (GLOBAL, QUESTIONS ACTIVES)
+                       NMTOT    =    0      NMACT    =    0     : NOMBRE TOTAL DE MODALITES   (GLOBAL, QUESTIONS ACTIVES)
+                       NITOT    =   68      NIACT    =   68     : NOMBRE D'INDIVIDUS  (TOTAL, ACTIFS)
+                       PITOT    =   68.00   PIACT    =   68.00  : POIDS DES INDIVIDUS (TOTAL, ACTIFS)
+                       LANAL    =    1                          : RECODAGE DES REPONSES MANQUANTES
+                       NVSTA(1) =    0      NVSTA(2) =    0     : NOMBRE DE QUESTIONS  (ACTIVES, ILLUSTRATIVES)
+                       NVSTA(3) =    4      NVSTA(4) =    0     : NOMBRE DE CONTINUES  (ACTIVES, ILLUSTRATIVES)
+                       NVSTA(5) =    0      NVSTA(6) =    0     : NOMBRE DE FREQUENCES (ACTIVES, ILLUSTRATIVES)
+                       NVSTA(7) =    0      NVSTA(8) =    0     : NOMBRE DE DISTANCES  (ACTIVES, ILLUSTRATIVES)
+Z
+p 
+b2PARAMETRES LUS SUR NDON 
+  ENREGISTREMENT 1 ... TITRE : Sélection des individus et des variables pour l'analyse                         
+  ENREGISTREMENT 2 ... NVTOT =      5     : NOMBRE DE VARIABLES ENREGISTREES
+                       NIDI  =      1     : LONGUEUR DE L'IDENTIFICATEUR DES INDIVIDUS
+                       NITOT =     68     : NOMBRE D'INDIVIDUS ENREGISTRES
+                       TEST  = 999999.00  : VALEUR REPERANT LES DONNEES CONTINUES MANQUANTES
+Z 
+p 
+b2PARAMETRES LUS SUR NGRI 
+  ENREGISTREMENT 1 ... TITRE : Classification hiérarchique directe                                             
+  ENREGISTREMENT 2 ... NINDI =   68     : NOMBRE D'INDIVIDUS AGREGES
+                       NCTET =    2     : NOMBRE DE TERMINAUX EN TETE
+                       NTERM =   50     : NOMBRE D'ELEMENTS TERMINAUX ENREGISTRES
+                       NVARU =    4     : NOMBRE DE VARIABLES UTILISEES
+                       PTOTI =   68.00  : POIDS TOTAL DES INDIVIDUS
+                       LORIG =    1     : ORIGINE (A.C.P. : CORRELATIONS       )
+                       LMETH =    1     : PROCEDURE (RECIP)
+Z 
+ 2FIN DE LA PROCEDURE ** ECGRI **
+Z 
+a1FIN NORMALE DE L'ANALYSE
+Z 
